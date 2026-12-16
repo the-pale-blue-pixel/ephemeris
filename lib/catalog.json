@@ -1,0 +1,4406 @@
+[
+  {
+    "name": "Voyager 1",
+    "id": "-31",
+    "code": "V1",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-31"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-31"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          11.0,
+          2.0,
+          11.0,
+          -2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-31"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Voyager 2",
+    "id": "-32",
+    "code": "V2",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-32"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-32"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-32"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-32"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-32"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          11.0,
+          2.0,
+          11.0,
+          -2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-32"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "James Webb",
+    "id": "-170",
+    "code": "JW",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-170"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-170"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-170"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-170"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-170"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          11.0,
+          2.0,
+          11.0,
+          -2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-170"
+        ]
+      }
+    ],
+    "family": "observatorio"
+  },
+  {
+    "name": "ISS",
+    "id": "-125544",
+    "code": "IS",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-125544"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          4.330127018922184,
+          5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-125544"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          3.7679491924311606,
+          10.526279441628816,
+          7.2320508075688394,
+          8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-125544"
+        ]
+      }
+    ],
+    "family": "habitable"
+  },
+  {
+    "name": "Hubble",
+    "id": "-48",
+    "code": "HB",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-48"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-48"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-48"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-48"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          4.330127018922184,
+          5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-48"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          3.7679491924311606,
+          10.526279441628816,
+          7.2320508075688394,
+          8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-48"
+        ]
+      }
+    ],
+    "family": "observatorio"
+  },
+  {
+    "name": "ACE",
+    "id": "-92",
+    "code": "AC",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-92"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-92"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-92"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-92"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          4.330127018922184,
+          5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-92"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          3.7679491924311606,
+          10.526279441628816,
+          7.2320508075688394,
+          8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-92"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "Chandra",
+    "id": "-151",
+    "code": "CH",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-151"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          4.330127018922184,
+          -5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-151"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -7.2320508075688394,
+          8.526279441628816,
+          -3.7679491924311606,
+          10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-151"
+        ]
+      }
+    ],
+    "family": "observatorio"
+  },
+  {
+    "name": "Solar Orbiter",
+    "id": "-144",
+    "code": "SO",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-144"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-144"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-144"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-144"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          4.330127018922184,
+          -5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-144"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -7.2320508075688394,
+          8.526279441628816,
+          -3.7679491924311606,
+          10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-144"
+        ]
+      }
+    ],
+    "family": "sensora",
+    "secondaryFamily": "observatorio"
+  },
+  {
+    "name": "Spitzer",
+    "id": "-79",
+    "code": "SP",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-79"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-79"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-79"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-79"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          4.330127018922184,
+          -5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-79"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -7.2320508075688394,
+          8.526279441628816,
+          -3.7679491924311606,
+          10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-79"
+        ]
+      }
+    ],
+    "family": "observatorio"
+  },
+  {
+    "name": "THEMIS-B",
+    "id": "-192",
+    "code": "TB",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-192"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5.0,
+          0.0,
+          -11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-192"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -11.0,
+          -2.0,
+          -11.0,
+          2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-192"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "Ulysses",
+    "id": "-55",
+    "code": "UL",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-55"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-55"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-55"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-55"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5.0,
+          0.0,
+          -11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-55"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -11.0,
+          -2.0,
+          -11.0,
+          2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-55"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Kepler",
+    "id": "-227",
+    "code": "KP",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-227"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-227"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-227"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-227"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5.0,
+          0.0,
+          -11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-227"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -11.0,
+          -2.0,
+          -11.0,
+          2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-227"
+        ]
+      }
+    ],
+    "family": "observatorio"
+  },
+  {
+    "name": "Galileo",
+    "id": "-77",
+    "code": "GA",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-77"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          -4.330127018922184,
+          -5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-77"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -3.7679491924311606,
+          -10.526279441628816,
+          -7.2320508075688394,
+          -8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-77"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Stardust (bus)",
+    "id": "-29",
+    "code": "ST",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-29"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-29"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-29"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-29"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          -4.330127018922184,
+          -5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-29"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -3.7679491924311606,
+          -10.526279441628816,
+          -7.2320508075688394,
+          -8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-29"
+        ]
+      }
+    ],
+    "family": "recolectora",
+    "familyNote": "Plataforma de la misión Stardust; la cápsula de retorno es un elemento distinto."
+  },
+  {
+    "name": "Pioneer 6",
+    "id": "-6",
+    "code": "P6",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-6"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-6"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-6"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-6"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          -4.330127018922184,
+          -5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-6"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -3.7679491924311606,
+          -10.526279441628816,
+          -7.2320508075688394,
+          -8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-6"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "Mariner 2",
+    "id": "-2",
+    "code": "M2",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-2"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          -4.330127018922184,
+          5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-2"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          7.2320508075688394,
+          -8.526279441628816,
+          3.7679491924311606,
+          -10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-2"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "GOES-5",
+    "id": "-112472",
+    "code": "G5",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-112472"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-112472"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-112472"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-112472"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          -4.330127018922184,
+          5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-112472"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          7.2320508075688394,
+          -8.526279441628816,
+          3.7679491924311606,
+          -10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-112472"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "SATCOM-C5",
+    "id": "-113631",
+    "code": "SC",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-113631"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-113631"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-113631"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-113631"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          -4.330127018922184,
+          5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-113631"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          7.2320508075688394,
+          -8.526279441628816,
+          3.7679491924311606,
+          -10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-113631"
+        ]
+      }
+    ],
+    "family": "enlace"
+  },
+  {
+    "name": "Infrared Space Observatory",
+    "id": "-640",
+    "code": "IR",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-640"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-640"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          11.0,
+          0.0,
+          1.8
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-640"
+        ]
+      }
+    ],
+    "family": "observatorio"
+  },
+  {
+    "name": "MRO Centaur Stage",
+    "id": "-74900",
+    "code": "MC",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74900"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74900"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74900"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74900"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74900"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          11.0,
+          0.0,
+          1.8
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74900"
+        ]
+      }
+    ],
+    "family": "etapa"
+  },
+  {
+    "name": "Apollo 11 S-IVB (etapa)",
+    "id": "-399110",
+    "code": "AP",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-399110"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-399110"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-399110"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-399110"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-399110"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          11.0,
+          0.0,
+          1.8
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-399110"
+        ]
+      }
+    ],
+    "family": "etapa"
+  },
+  {
+    "name": "New Horizons",
+    "id": "-98",
+    "code": "NH",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-98"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-98"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          11.0,
+          2.0,
+          11.0,
+          -2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-98"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-98"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Parker Solar Probe",
+    "id": "-96",
+    "code": "PS",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-96"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-96"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-96"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-96"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-96"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          11.0,
+          2.0,
+          11.0,
+          -2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-96"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-96"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "Juno",
+    "id": "-61",
+    "code": "JN",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-61"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-61"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-61"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-61"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-61"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          11.0,
+          2.0,
+          11.0,
+          -2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-61"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-61"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Cassini",
+    "id": "-82",
+    "code": "CS",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-82"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          4.330127018922184,
+          5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-82"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          3.7679491924311606,
+          10.526279441628816,
+          7.2320508075688394,
+          8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-82"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-82"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Mars Reconnaissance Orbiter",
+    "id": "-74",
+    "code": "MR",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          4.330127018922184,
+          5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          3.7679491924311606,
+          10.526279441628816,
+          7.2320508075688394,
+          8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-74"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "MAVEN",
+    "id": "-202",
+    "code": "MV",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-202"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-202"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-202"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-202"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          4.330127018922184,
+          5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-202"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          3.7679491924311606,
+          10.526279441628816,
+          7.2320508075688394,
+          8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-202"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-202"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "Mars Odyssey",
+    "id": "-53",
+    "code": "MO",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-53"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          4.330127018922184,
+          -5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-53"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -7.2320508075688394,
+          8.526279441628816,
+          -3.7679491924311606,
+          10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-53"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-53"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Mars Express",
+    "id": "-41",
+    "code": "ME",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-41"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-41"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-41"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-41"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          4.330127018922184,
+          -5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-41"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -7.2320508075688394,
+          8.526279441628816,
+          -3.7679491924311606,
+          10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-41"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-41"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Lunar Reconnaissance Orbiter",
+    "id": "-85",
+    "code": "LR",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-85"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-85"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-85"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-85"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          4.330127018922184,
+          -5.5,
+          9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-85"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -7.2320508075688394,
+          8.526279441628816,
+          -3.7679491924311606,
+          10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-85"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-85"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "OSIRIS-REx / APEX",
+    "id": "-64",
+    "code": "OS",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-64"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5.0,
+          0.0,
+          -11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-64"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -11.0,
+          -2.0,
+          -11.0,
+          2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-64"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-64"
+        ]
+      }
+    ],
+    "family": "recolectora",
+    "familyNote": "La misión recolectó muestras como OSIRIS-REx; su misión posterior se conoce como OSIRIS-APEX."
+  },
+  {
+    "name": "Rosetta",
+    "id": "-226",
+    "code": "RO",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-226"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-226"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-226"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-226"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5.0,
+          0.0,
+          -11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-226"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -11.0,
+          -2.0,
+          -11.0,
+          2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-226"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-226"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Dawn",
+    "id": "-203",
+    "code": "DA",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-203"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-203"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-203"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-203"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5.0,
+          0.0,
+          -11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-203"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -11.0,
+          -2.0,
+          -11.0,
+          2.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-203"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-203"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Hayabusa2",
+    "id": "-37",
+    "code": "HY",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-37"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          -4.330127018922184,
+          -5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-37"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -3.7679491924311606,
+          -10.526279441628816,
+          -7.2320508075688394,
+          -8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-37"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-37"
+        ]
+      }
+    ],
+    "family": "recolectora"
+  },
+  {
+    "name": "Lucy",
+    "id": "-49",
+    "code": "LU",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-49"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-49"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-49"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-49"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          -4.330127018922184,
+          -5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-49"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -3.7679491924311606,
+          -10.526279441628816,
+          -7.2320508075688394,
+          -8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-49"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-49"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Psyche",
+    "id": "-255",
+    "code": "PY",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-255"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-255"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-255"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-255"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -2.5,
+          -4.330127018922184,
+          -5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-255"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -3.7679491924311606,
+          -10.526279441628816,
+          -7.2320508075688394,
+          -8.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-255"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-255"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "SOHO",
+    "id": "-21",
+    "code": "SH",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-21"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          -4.330127018922184,
+          5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-21"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          7.2320508075688394,
+          -8.526279441628816,
+          3.7679491924311606,
+          -10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-21"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-21"
+        ]
+      }
+    ],
+    "family": "observatorio"
+  },
+  {
+    "name": "STEREO-A",
+    "id": "-234",
+    "code": "SA",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-234"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-234"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-234"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-234"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          -4.330127018922184,
+          5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-234"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          7.2320508075688394,
+          -8.526279441628816,
+          3.7679491924311606,
+          -10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-234"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-234"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "STEREO-B",
+    "id": "-235",
+    "code": "SB",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          -5,
+          5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-235"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          -5,
+          5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-235"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          5,
+          -5,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-235"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          5,
+          -5,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-235"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          2.5,
+          -4.330127018922184,
+          5.5,
+          -9.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-235"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          7.2320508075688394,
+          -8.526279441628816,
+          3.7679491924311606,
+          -10.526279441628816
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-235"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-235"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "Wind",
+    "id": "-8",
+    "code": "WI",
+    "glyph": [
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-8"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-8"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          11.0,
+          0.0,
+          1.8
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-8"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-8"
+        ]
+      }
+    ],
+    "family": "sensora"
+  },
+  {
+    "name": "MESSENGER",
+    "id": "-236",
+    "code": "MS",
+    "glyph": [
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          -5,
+          5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-236"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-236"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          0,
+          5,
+          -5,
+          0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-236"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          -5,
+          0,
+          0,
+          -5
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-236"
+        ]
+      },
+      {
+        "kind": "line",
+        "coords": [
+          5.0,
+          0.0,
+          11.0,
+          0.0
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1.2,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-236"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          11.0,
+          0.0,
+          1.8
+        ],
+        "color": "#FFFDF4",
+        "value": "",
+        "width": 1,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-236"
+        ]
+      },
+      {
+        "kind": "circle",
+        "coords": [
+          0,
+          0,
+          1.25
+        ],
+        "color": "#FFFDF4",
+        "value": "#FFFDF4",
+        "width": 0.5,
+        "size": 12,
+        "anchor": "middle",
+        "role": "spacecraft",
+        "targets": [
+          "-236"
+        ]
+      }
+    ],
+    "family": "exploradora"
+  },
+  {
+    "name": "Sol",
+    "id": "10",
+    "code": "SOL",
+    "symbol": "☉",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Luna",
+    "id": "301",
+    "code": "LUN",
+    "symbol": "☽",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Mercurio",
+    "id": "199",
+    "code": "MER",
+    "symbol": "☿",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Venus",
+    "id": "299",
+    "code": "VEN",
+    "symbol": "♀",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Marte",
+    "id": "499",
+    "code": "MAR",
+    "symbol": "♂",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Júpiter",
+    "id": "599",
+    "code": "JUP",
+    "symbol": "♃",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Saturno",
+    "id": "699",
+    "code": "SAT",
+    "symbol": "♄",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Urano",
+    "id": "799",
+    "code": "URA",
+    "symbol": "♅",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Neptuno",
+    "id": "899",
+    "code": "NEP",
+    "symbol": "♆",
+    "glyph": [],
+    "kind": "planet"
+  },
+  {
+    "name": "Plutón",
+    "id": "999",
+    "code": "PLU",
+    "symbol": "♇",
+    "glyph": [],
+    "kind": "planet"
+  }
+]
