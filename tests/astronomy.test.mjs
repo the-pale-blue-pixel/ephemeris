@@ -10,3 +10,5 @@ test('aspectos circulares y separación esférica',()=>{const p=relations([{id:'
 test('etiquetas densas no cambian coordenadas',()=>{const rows=Array.from({length:41},(_,i)=>({lon:i%2?.1:359.9}));const original=JSON.stringify(rows),p=labels(rows).sort((a,b)=>a-b);assert.equal(JSON.stringify(rows),original);for(let i=0;i<p.length;i++)assert.ok((p[(i+1)%p.length]+(i===p.length-1?360:0))-p[i]>7.999);});
 
 test('desfase vacío usa UTC y los signos modifican correctamente el instante',()=>{assert.equal(parseInput({...form,offset:''}).utc,'2024-12-31T23:59:00.000Z');assert.equal(parseInput({...form,offset:'+06:00'}).utc,'2024-12-31T17:59:00.000Z');assert.equal(parseInput({...form,offset:'-06:00'}).utc,'2025-01-01T05:59:00.000Z');});
+
+test('acepta signo menos tipográfico en coordenadas y desfase',()=>{const o=parseInput({date:'04/10/1965',time:'22:00',offset:'−06:00',coords:'22.7709, −102.5832',altitude:2500});assert.equal(o.longitude,-102.5832);assert.equal(o.utc,'1965-10-05T04:00:00.000Z');assert.equal(o.altitude,2500);});
