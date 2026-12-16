@@ -1,3 +1,3 @@
 import type { NextConfig } from "next";
-const config: NextConfig = {};
+const config: NextConfig = { output: "export", basePath: "/ephemeris", images: { unoptimized: true }, trailingSlash: true };
 export default config;

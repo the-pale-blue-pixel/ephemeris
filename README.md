@@ -1,20 +1,11 @@
 # EPHEMERIS · Spacecraft Natal Chart
 
-Cartografía cosmológica especulativa que combina cuerpos celestes y máquinas aeroespaciales. Las posiciones aparentes se consultan en JPL Horizons; los arquetipos y correspondencias son atribuciones simbólicas retrospectivas, no predicciones.
+Cartografía cosmológica especulativa: la interfaz se publica con GitHub Pages y la consulta de posiciones se realiza mediante un servicio independiente que accede a JPL Horizons.
 
-## Ejecutar
+## Desarrollo
 
-Requiere Node.js 22.13 o posterior y conexión a Internet.
+Requiere Node.js 22.13 o posterior. Ejecuta `npm install`, `npm run dev` y abre http://localhost:3000/ephemeris/. Las pruebas se ejecutan con `npm test`.
 
-```sh
-npm install
-npm run dev
-```
+`npm run build` genera una versión estática en `out/`. Para actualizar la web publicada desde la rama principal hay que copiar el contenido de `out/` a la raíz del repositorio, conservar `.nojekyll` y subir ambos archivos fuente y archivos generados.
 
-Abrir http://localhost:3000. Las pruebas se ejecutan con `npm test`.
-
-## Despliegue
-
-La aplicación necesita alojamiento Next.js con funciones de servidor y acceso a la API pública de JPL Horizons. Para desplegar en Vercel, importa este repositorio, conserva la configuración de Next.js y ejecuta `npm run build`; no requiere variables de entorno. GitHub Pages por sí solo no ejecuta `/api/ephemeris`.
-
-El formulario interpreta un desfase UTC vacío como UTC+00:00; para un cálculo local debe indicarse el desfase vigente en la fecha.
+La hora en el formulario se interpreta como UTC cuando no se indica un desfase. Para una carta local es importante indicar el desfase vigente en esa fecha. Los arquetipos son atribuciones retrospectivas; no describen influencias físicas ni predicciones.
