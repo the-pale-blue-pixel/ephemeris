@@ -1,2 +1,2 @@
 :HL["/ephemeris/_next/static/css/3f35fb690f1d68c0.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"E9Tum73XUaCUGJyJPqunc"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"BWmQ0e1fEQfHrdILjxipb"}
